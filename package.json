@@ -1,0 +1,27 @@
+{
+  "name": "jedidiah",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jedidiah - Offline-first Personal Companion & Exam Prep Studio",
+  "scripts": {
+    "vendor": "node scripts/vendor-fetch.js",
+    "prepare:web": "node scripts/prepare-web.js",
+    "android:sync": "npm run vendor && npm run prepare:web && npx cap sync android && node native/setup-native-alarm.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/filesystem": "^8.0.0",
+    "@capacitor/share": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "chart.js": "^4.4.7",
+    "firebase": "^11.1.0",
+    "jszip": "^3.10.1",
+    "mathjax-full": "^3.2.2",
+    "pdfjs-dist": "^4.10.38",
+    "@huggingface/transformers": "^3.3.3"
+  }
+}
