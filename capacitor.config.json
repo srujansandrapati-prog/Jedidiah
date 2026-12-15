@@ -1,0 +1,12 @@
+{
+  "appId": "com.srujan.jonathan",
+  "appName": "Jedidiah",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#F8FAFC"
+  }
+}
