@@ -1,5 +1,3 @@
-import { initAlarms } from './alarms.js';
-import { initTimers } from './timers.js';
 import { db } from './core/db.js';
 import { runMigrations } from './core/migrate.js';
 import { initI18n, getLang, setLang, t } from './core/i18n.js';
@@ -7,6 +5,8 @@ import { router } from './core/router.js';
 import { bus } from './core/bus.js';
 import { emptyStateHTML, toast } from './core/ui.js';
 import { platform } from './platform.js';
+import { initTimers } from './timers.js';
+import { initAlarms } from './alarms.js';
 
 const ROUTE_META = {
   today: { module: './views/today.js', titleKey: 'nav.today', batch: 2 },
@@ -99,6 +99,7 @@ async function boot() {
     await runMigrations();
     await initI18n();
     await initShellControls();
+    await initTimers();
     await initAlarms();
 
     for (const [name, meta] of Object.entries(ROUTE_META)) {
