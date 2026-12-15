@@ -99,6 +99,7 @@ async function boot() {
     await runMigrations();
     await initI18n();
     await initShellControls();
+    await initAlarms();
 
     for (const [name, meta] of Object.entries(ROUTE_META)) {
       router.register(name, createLazyRoute(name, meta));
