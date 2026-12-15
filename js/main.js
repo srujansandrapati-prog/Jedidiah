@@ -1,3 +1,4 @@
+import { initTimers } from './timers.js';
 import { db } from './core/db.js';
 import { runMigrations } from './core/migrate.js';
 import { initI18n, getLang, setLang, t } from './core/i18n.js';
