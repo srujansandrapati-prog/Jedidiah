@@ -1,3 +1,4 @@
+import { initAlarms } from './alarms.js';
 import { initTimers } from './timers.js';
 import { db } from './core/db.js';
 import { runMigrations } from './core/migrate.js';
