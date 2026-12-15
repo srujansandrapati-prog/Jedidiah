@@ -659,3 +659,183 @@
   flex-wrap: wrap;
   gap: 10px;
   }
+
+/* ---------- Batch 3: Timetable Importer & Strict Alarm Overlay ---------- */
+.tt-step { margin-bottom: 12px; }
+.tt-step-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.mono-small {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.tt-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+.tt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.tt-table th, .tt-table td {
+  padding: 6px;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+}
+.tt-table th {
+  background: var(--bg-subtle);
+  font-weight: 700;
+  color: var(--navy-900);
+}
+.tt-cell-input {
+  width: 100%;
+  min-width: 72px;
+  padding: 5px 7px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+}
+.tt-row-bad td { background: var(--danger-100); }
+.tt-error-list {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-md);
+  background: var(--danger-100);
+  color: var(--danger-600);
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.tt-error-list:empty { display: none; }
+.tt-import-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* Full-Screen Alarm Overlay */
+.alarm-screen {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: linear-gradient(160deg, #0F172A 0%, #1E3A8A 100%);
+}
+.alarm-card {
+  width: min(520px, 100%);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-md);
+}
+.alarm-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.alarm-step-pill {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--royal-600);
+}
+.alarm-title {
+  font-size: 24px;
+  color: var(--navy-950);
+  margin-top: 10px;
+}
+.alarm-time-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.alarm-challenge-box {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+}
+.alarm-ch-tag {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--royal-600);
+  margin-bottom: 8px;
+}
+.alarm-prompt {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy-950);
+  margin-bottom: 10px;
+}
+.alarm-hint {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+.alarm-verse-quote {
+  margin: 0 0 12px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--royal-600);
+  background: var(--bg-surface);
+  font-style: italic;
+  user-select: none;
+}
+.alarm-input { margin-bottom: 10px; }
+.alarm-submit-btn { width: 100%; }
+.alarm-mcq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.alarm-mcq-btn {
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+}
+.alarm-mcq-btn.wrong {
+  border-color: var(--danger-600);
+  background: var(--danger-100);
+}
+.alarm-feedback {
+  min-height: 20px;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--danger-600);
+}
+.alarm-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+}
+.shake-meter-wrap {
+  height: 14px;
+  border-radius: var(--radius-full);
+  background: var(--border-subtle);
+  overflow: hidden;
+  margin: 12px 0 6px;
+}
+.shake-meter-fill {
+  height: 100%;
+  background: var(--royal-600);
+  transition: width 0.12s linear;
+}
+.shake-count-lbl {
+  font-weight: 700;
+  color: var(--navy-800);
+  font-size: 14px;
+}
